@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Homework1", "Homework1\Homework1.csproj", "{15BD4CCA-EA0D-444F-B9AE-8A8897F8B243}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Amount-0", "..\計算個別字串數量\Amount\Amount-0\Amount-0.csproj", "{57D0C345-3D79-3A59-CD98-E07F807FE9FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuessNumber-0", "..\猜數字遊戲\GuessNumber\GuessNumber-0\GuessNumber-0.csproj", "{390A7EE9-195E-8AFB-5555-D4067FB2A4A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{15BD4CCA-EA0D-444F-B9AE-8A8897F8B243}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15BD4CCA-EA0D-444F-B9AE-8A8897F8B243}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15BD4CCA-EA0D-444F-B9AE-8A8897F8B243}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15BD4CCA-EA0D-444F-B9AE-8A8897F8B243}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57D0C345-3D79-3A59-CD98-E07F807FE9FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57D0C345-3D79-3A59-CD98-E07F807FE9FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57D0C345-3D79-3A59-CD98-E07F807FE9FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57D0C345-3D79-3A59-CD98-E07F807FE9FD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{390A7EE9-195E-8AFB-5555-D4067FB2A4A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{390A7EE9-195E-8AFB-5555-D4067FB2A4A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{390A7EE9-195E-8AFB-5555-D4067FB2A4A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{390A7EE9-195E-8AFB-5555-D4067FB2A4A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DB9FFC8D-E9F9-4E2E-957F-4D00C837EE70}
+	EndGlobalSection
+EndGlobal
